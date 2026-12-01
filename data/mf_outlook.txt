@@ -1,10 +1,10 @@
-AWIO20 FMEE 291203
+AWIO20 FMEE 301125
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/11/29 A 1200 UTC
+DATE: 2026/11/30 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
@@ -12,26 +12,18 @@ NIL.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin displays a remnant Monsoon Trough (MT) pattern between 5oS/49oE and 12oS/65oE, featuring two low-pressure areas at each tip of the MT (one located west of the Seychelles, the other halfway between the Mascarenes and the Chagos archipelagos), both associated with moderate to strong convection locally. Over the eastern part of the basin, a Near-Equatorial Trough (NET) pattern is present east of 82oE, prolonging into the Indonesian AoR, centered around 4-5oS. Elsewhere, convective activity is generally weak.
+The basin has lost its residual Monsoon Trough (MT) pattern with the weakening of equatorial winds to the west. Convective activity is weak to moderate near the residual circulations. In the far eastern part of the basin, east of 85oE and extending into Indonesian AoR, a Near-Equatorial Trough (NET) is present.
 
-Equatorial wave activity becomes temporarily less favorable for cyclogenesis over a large part of the basin, due to the dry phase of the MJO, to which adds the anticyclonic phase of a Rossby wave over the centre of the basin (as the cyclonic phase moves away to the west while weakening). In the Indonesian AoR, following a weak Kelvin wave, a new equatorial Rossby wave train enables a NET configuration and favors the birth of a new low-pressure area, also enhanced by easterly wave activity. This slightly more conducive pattern should move in over the east of our basin by the end of the coming week.
+Equatorial wave activity has temporarily become unfavorable for cyclogenesis over much of the basin, due to the dry phase of the MJO and the passage of the anticyclonic phase of a Rossby wave over the central basinboth of which promote easterly wind anomalies.In the east, the new equatorial Rossby wave train is contributing to the formation of the NET pattern and the establishment of a low-pressure circulation. This more favorable pattern is expected to gradually shift westward and may temporarily benefit from a weak Kelvin wave.
 
-Low-pressure area incoming from the Indonesian AoR :At the eastern tip of the NET, a weak low-pressure area is currently forming off the south-western coast of Sumatra, near 5.5oS/101oE, benefiting from enhanced vorticity due to equatorial wave activity (ER and easterly waves). NWP models forecast that it will move into our AoR from Thursday December 3rd onwards. According to the majority of scenarios, it should remain weak at least until Friday 4th because of rather unconducive environmental conditions (lack of low-level convergence on its equatorial side, moderate wind shear). However, a few EPS members as well as some rare deterministic scenarios (CMC, JMA) suggest tropical storm formation within the next 5 days, but they seem overreactive given the rather unfavorable environment, at least for the moment.
+Low-pressure area incoming from the Indonesian AoR :East of the NET, a weak low-pressure system being monitored by the BMKG is forming off the southwest coast of Sumatra, near 4.5oS/98.5oE. It is moving westward and, according to various models, could enter our area of responsibility as early as Thursday. It is currently moving through a poorly conducive environmen to its development. From the middle of the week onward, conditions could gradually improve for cyclogenesis, with increased convergenceparticularly on the polar sideas well as strengthening upper-level divergence. However, equatorial convergence is expected to remain the limiting factor until early next week. Numerical models show a stronger signal this Monday, with mostly a low risk forecast by the main physical and even some AI ensemble models, in the next 5 days.
 
-The risk of tropical storm formation over the east of the basin, from the suspect area born in the Indonesian AoR, is estimated to be near zero over the next 5 days.
-
-Weakening zone of disturbed weather over the centre of the basin :Recent satellite imagery shows an exposed, elongated vortex, centered near 12.5oS/65.5oE, displaced far to the west of a weakening convective mass, due to strong west-to-northwesterly wind shear. Conditions are now definitely unfavorable for development. Models no longer forecast any tropical storm formation for this low.
-
-For the next 5 days, there is no potential for this suspect area to develop into a tropical storm.
-
-Low-pressure area to the west of the Seychelles :This Sunday morning's 0538Z ASCAT-C pass shows a closed but elongated circulation centered near 5.6oS/50.2oE, with winds around 25 kt in its northern semi-circle. Convective activity is rather strong around this low, without displaying any particular organization.Numerical models do not suggest any significant development of this low, mostly because of northerly wind shear, dry air intrusions and lack of convergence on its southern side.
-
-For the next 5 days, there is no potential for the suspect area located west of the Seychelles to develop into a tropical storm.
+The risk of the formation or entry of a tropical storm over the east of the basin, becomes very low from Thursday, December 3rd .
 
 
 
 10-day outlook:
-Chances of cyclogenesis for the suspect area coming from the Indonesian AoR could gradually increase in the following days, especially over the following week, as low-level convergence increases (helped, among other things, by a Kelvin wave passing by around December 7-8th, as well as some active MRG wave activity, both adding to the aforementioned ER and easterly wave activity).
+Chances of cyclogenesis for the suspect area coming from the Indonesian AoR could gradually increase if it did not happen earlier in the following days, as low-level convergence increases due to the passage of a new Kelvin wave and others (MRG,..).
 
 NOTA BENE: The likelihood is an estimate of the chance of genesis of a moderate tropical storm over the basin within the next five days:
 
@@ -39,4 +31,5 @@ Very low: less than 10%      Moderate: 30% to 60%      Very high: over 90%
 Low: 10% to 30%              High: 60% to 90%
 
 The Southwestern Indian ocean basin extends from the Equator to 40S and from the african coastlines to 90E.
+
 
