@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T04:02Z",
- "generated_mut": "Tue 01 Dec 2026 08:02",
+ "generated": "2026-12-01T05:03Z",
+ "generated_mut": "Tue 01 Dec 2026 09:03",
  "closing_in": false,
  "mauritius_warning": null,
  "rodrigues_warning": null,
@@ -12,7 +12,5 @@
  "headline": "No active cyclones in the South-West Indian Ocean",
  "storms": [],
  "disturbances": [],
- "feed_errors": [
-  "GDACS feed: The read operation timed out"
- ]
+ "feed_errors": []
 }
