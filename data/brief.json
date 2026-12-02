@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T06:04Z",
- "generated_mut": "Tue 01 Dec 2026 10:04",
+ "generated": "2026-12-02T02:27Z",
+ "generated_mut": "Wed 02 Dec 2026 06:27",
  "closing_in": false,
  "mauritius_warning": null,
  "rodrigues_warning": null,
@@ -14,8 +14,8 @@
  "disturbances": [
   {
    "id": "90S",
-   "chance": "low",
-   "summary": "Watching Invest 90S near 3.5\u00b0S 97.2\u00b0E, winds 33-43 km/h: 4,682 km from Mauritius, 5,659 km from Antananarivo. JTWC chance of becoming a tropical cyclone within 24 h: low."
+   "chance": "medium",
+   "summary": "Watching Invest 90S near 3.5\u00b0S 95.9\u00b0E, winds 33-43 km/h: 4,553 km from Mauritius, 5,525 km from Antananarivo. JTWC chance of becoming a tropical cyclone within 24 h: medium."
   }
  ],
  "feed_errors": []

@@ -1,10 +1,10 @@
-AWIO20 FMEE 301125
+AWIO20 FMEE 011201
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/11/30 A 1200 UTC
+DATE: 2026/12/01 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
@@ -12,18 +12,18 @@ NIL.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin has lost its residual Monsoon Trough (MT) pattern with the weakening of equatorial winds to the west. Convective activity is weak to moderate near the residual circulations. In the far eastern part of the basin, east of 85oE and extending into Indonesian AoR, a Near-Equatorial Trough (NET) is present.
+The basin does not have any distinctive features. Convective activity is weak within the residual circulations near the Seychelles archipelago and Diego Garcia, as well as within a convergence zone south of the Mascarene Islands.
 
 Equatorial wave activity has temporarily become unfavorable for cyclogenesis over much of the basin, due to the dry phase of the MJO and the passage of the anticyclonic phase of a Rossby wave over the central basinboth of which promote easterly wind anomalies.In the east, the new equatorial Rossby wave train is contributing to the formation of the NET pattern and the establishment of a low-pressure circulation. This more favorable pattern is expected to gradually shift westward and may temporarily benefit from a weak Kelvin wave.
 
-Low-pressure area incoming from the Indonesian AoR :East of the NET, a weak low-pressure system being monitored by the BMKG is forming off the southwest coast of Sumatra, near 4.5oS/98.5oE. It is moving westward and, according to various models, could enter our area of responsibility as early as Thursday. It is currently moving through a poorly conducive environmen to its development. From the middle of the week onward, conditions could gradually improve for cyclogenesis, with increased convergenceparticularly on the polar sideas well as strengthening upper-level divergence. However, equatorial convergence is expected to remain the limiting factor until early next week. Numerical models show a stronger signal this Monday, with mostly a low risk forecast by the main physical and even some AI ensemble models, in the next 5 days.
+Low-pressure area incoming from the Indonesian AoR :East of 90oE, a weak low-pressure system being monitored by the BMKG is forming off the southwest coast of Sumatra, near 3.5oS/96.5oE. It is moving westward and is expected to enter our area of responsibility around Friday, according to various models. It is currently in an environment that is not very conducive to its development in the short term. By the end of the week, conditions could gradually become more conducive to cyclogenesis as convergence increasesparticularly on the polar sidealong with stronger upper-level divergence, decreasing vertical wind shear, and very warm surface waters (2930oC).  The deterministic IFS and GFS models suggest a small system that could develop rapidly by the end of this week or early next week. The majority of members in the leading physical and AI ensemble models forecast that it will develop into at least a tropical storm within the next 5 days.
 
-The risk of the formation or entry of a tropical storm over the east of the basin, becomes very low from Thursday, December 3rd .
+The risk of a tropical storm forming or entering the eastern part of the basin is low on Friday, December 4, and then becomes moderate through Sunday, December 5.
 
 
 
 10-day outlook:
-Chances of cyclogenesis for the suspect area coming from the Indonesian AoR could gradually increase if it did not happen earlier in the following days, as low-level convergence increases due to the passage of a new Kelvin wave and others (MRG,..).
+Chances of cyclogenesis for the suspect area coming from the Indonesian AoR  could remain significant this week if it has not materialized by then due to improved low-level convergence brought on by the passage of a new Kelvin wave and other waves (MRG, etc.).
 
 NOTA BENE: The likelihood is an estimate of the chance of genesis of a moderate tropical storm over the basin within the next five days:
 
