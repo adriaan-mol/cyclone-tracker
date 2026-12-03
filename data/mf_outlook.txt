@@ -1,10 +1,10 @@
-AWIO20 FMEE 021328
+AWIO20 FMEE 031103
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/02 A 1200 UTC
+DATE: 2026/12/03 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
@@ -12,18 +12,18 @@ NIL.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin has no particular configuration. However, a Near Equatorial Trough (NET) is currently forming in the far east of our area of responsibility, near 3oS, close to a convective cluster that constitutes a suspect area in the Indonesian basin. Convective activity is also present and weak within the residual circulations located near Diego Garcia.
+The basin shows a nascent Near-Equatorial Trough (NET) configuration in the far east of our area of responsibility, near 5oS, west of system 90S tracked by the Jakarta TCWC. Moderate to strong convective activity is therefore concentrated in this area. Weak to moderate convective activity is also present near Diego Garcia.
 
-In a dry Madden-Julian oscillation (MJO context), the wave conditions are currently not conducive to cyclogenesis. However, the approach of a cyclonic Equatorial Rossby Wave (ER) will enable the establishment of a NET, initially in the eastern part of the basin and then stretching toward the center. Additionally, the ER amplifies the southeasterly wind anomaly, which could improve convergence on the polar side and favor cyclogenesis.
+In a dry Madden-Julian Oscillation (MJO) context, the wave conditions are currently unfavorable for cyclogenesis. However, the presence of an Equatorial Rossby Wave (ER) on the far eastern part of the basin contributes to improved convergence on the poleward side and has favored cyclogenesis of the system in the Indonesian basin, at the boundary with our basin.
 
-Low-pressure area incoming from the Indonesian AoR :The 90S system, currently monitored by the BMKG and located at 12Z offshore southwest of Sumatra, is in the process of forming. A center was clearly identifiable on the AMSR3 imagery from 01/12 at 0722Z (3.5oS, 96.3oE). Its intensity was analyzed at 25 kt of sustained winds at 00 UTC. It is moving west-southwestward and is expected to enter our area of responsibility by Thursday evening, according to several deterministic and ensemble models. Environmental conditions appear to be improving and becoming favorable for cyclogenesis: Deep-layer shear is decreasing, convergence and vorticity are improving due to the passage of the Equatorial Rossby Wave (ER), upper-level divergence is expected to develop starting Friday. Additionally, moisture levels and sea surface temperatures are high.The IFS and GFS deterministic models suggest a small system that could develop rapidly from next night. Most members of the physical and AI-based ensemble models forecast at least a development into a tropical storm within the next 2 days.
+Moderate Tropical Storm originating from the Indonesian area:System 90S, currently tracked by BMKG, is located near the boundary of our basin at 5.9oS/90.7oE as of 09 UTC. Its intensity is estimated at 35 kt by BMKG. It is expected to enter our basin very soon, and monitoring by the RSMC of Reunion will begin at 18 UTC. Environmental conditions are favorable for rapid intensification for this small-sized system.For further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
 
-The risk of a tropical storm forming or entering the eastern part of the basin is high in the next 48 hours.
+The risk of entry of a tropical storm in the eastern part of the basin is high in the next 48 hours.
 
 
 
 10-day outlook:
-Chances of cyclogenesis for the suspect area coming from the Indonesian AoR  could remain significant this week if it has not materialized by then due to improved low-level convergence brought on by the passage of a new Kelvin wave and other waves (MRG, etc.).
+Nothing to report
 
 NOTA BENE: The likelihood is an estimate of the chance of genesis of a moderate tropical storm over the basin within the next five days:
 
