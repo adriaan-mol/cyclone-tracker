@@ -1,10 +1,10 @@
-AWIO20 FMEE 011201
+AWIO20 FMEE 021328
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/01 A 1200 UTC
+DATE: 2026/12/02 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
@@ -12,13 +12,13 @@ NIL.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin does not have any distinctive features. Convective activity is weak within the residual circulations near the Seychelles archipelago and Diego Garcia, as well as within a convergence zone south of the Mascarene Islands.
+The basin has no particular configuration. However, a Near Equatorial Trough (NET) is currently forming in the far east of our area of responsibility, near 3oS, close to a convective cluster that constitutes a suspect area in the Indonesian basin. Convective activity is also present and weak within the residual circulations located near Diego Garcia.
 
-Equatorial wave activity has temporarily become unfavorable for cyclogenesis over much of the basin, due to the dry phase of the MJO and the passage of the anticyclonic phase of a Rossby wave over the central basinboth of which promote easterly wind anomalies.In the east, the new equatorial Rossby wave train is contributing to the formation of the NET pattern and the establishment of a low-pressure circulation. This more favorable pattern is expected to gradually shift westward and may temporarily benefit from a weak Kelvin wave.
+In a dry Madden-Julian oscillation (MJO context), the wave conditions are currently not conducive to cyclogenesis. However, the approach of a cyclonic Equatorial Rossby Wave (ER) will enable the establishment of a NET, initially in the eastern part of the basin and then stretching toward the center. Additionally, the ER amplifies the southeasterly wind anomaly, which could improve convergence on the polar side and favor cyclogenesis.
 
-Low-pressure area incoming from the Indonesian AoR :East of 90oE, a weak low-pressure system being monitored by the BMKG is forming off the southwest coast of Sumatra, near 3.5oS/96.5oE. It is moving westward and is expected to enter our area of responsibility around Friday, according to various models. It is currently in an environment that is not very conducive to its development in the short term. By the end of the week, conditions could gradually become more conducive to cyclogenesis as convergence increasesparticularly on the polar sidealong with stronger upper-level divergence, decreasing vertical wind shear, and very warm surface waters (2930oC).  The deterministic IFS and GFS models suggest a small system that could develop rapidly by the end of this week or early next week. The majority of members in the leading physical and AI ensemble models forecast that it will develop into at least a tropical storm within the next 5 days.
+Low-pressure area incoming from the Indonesian AoR :The 90S system, currently monitored by the BMKG and located at 12Z offshore southwest of Sumatra, is in the process of forming. A center was clearly identifiable on the AMSR3 imagery from 01/12 at 0722Z (3.5oS, 96.3oE). Its intensity was analyzed at 25 kt of sustained winds at 00 UTC. It is moving west-southwestward and is expected to enter our area of responsibility by Thursday evening, according to several deterministic and ensemble models. Environmental conditions appear to be improving and becoming favorable for cyclogenesis: Deep-layer shear is decreasing, convergence and vorticity are improving due to the passage of the Equatorial Rossby Wave (ER), upper-level divergence is expected to develop starting Friday. Additionally, moisture levels and sea surface temperatures are high.The IFS and GFS deterministic models suggest a small system that could develop rapidly from next night. Most members of the physical and AI-based ensemble models forecast at least a development into a tropical storm within the next 2 days.
 
-The risk of a tropical storm forming or entering the eastern part of the basin is low on Friday, December 4, and then becomes moderate through Sunday, December 5.
+The risk of a tropical storm forming or entering the eastern part of the basin is high in the next 48 hours.
 
 
 
