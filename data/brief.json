@@ -1,16 +1,22 @@
 {
- "generated": "2026-12-03T09:19Z",
- "generated_mut": "Thu 03 Dec 2026 13:19",
+ "generated": "2026-12-03T10:19Z",
+ "generated_mut": "Thu 03 Dec 2026 14:19",
  "closing_in": false,
  "mauritius_warning": null,
  "rodrigues_warning": null,
  "warning_lines": [],
- "storm_count": 0,
+ "storm_count": 1,
  "image_url": "https://adriaan-mol.github.io/cyclone-tracker/latest.png",
  "image_raw_url": "https://raw.githubusercontent.com/adriaan-mol/cyclone-tracker/main/latest.png",
  "tracker_url": "https://adriaan-mol.github.io/cyclone-tracker/",
- "headline": "No cyclones yet; watching 1 disturbance (Invest 90S)",
- "storms": [],
+ "headline": "No cyclone threatening Mauritius or Madagascar",
+ "storms": [
+  {
+   "name": "Five",
+   "closing_in": false,
+   "summary": "Five (tropical storm (jtwc estimate), max wind 65 km/h) is 3,948 km from Mauritius, moving W at 26 km/h. Closest to Madagascar's coast: 3,350 km, Tue 08 Dec ~10:00 (in 116 h). Closest to Mauritius: 2,848 km, Tue 08 Dec ~10:00 (in 116 h)."
+  }
+ ],
  "disturbances": [
   {
    "id": "90S",
@@ -18,7 +24,5 @@
    "summary": "Watching Invest 90S near 4.2\u00b0S 94.2\u00b0E: 4,349 km from Mauritius, 5,321 km from Antananarivo. JTWC chance of becoming a tropical cyclone within 24 h: unknown."
   }
  ],
- "feed_errors": [
-  "JTWC: not a JTWC track file"
- ]
+ "feed_errors": []
 }
