@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T16:22Z",
- "generated_mut": "Thu 03 Dec 2026 20:22",
+ "generated": "2026-12-04T07:55Z",
+ "generated_mut": "Fri 04 Dec 2026 11:55",
  "closing_in": false,
  "mauritius_warning": null,
  "rodrigues_warning": null,
@@ -12,17 +12,11 @@
  "headline": "No cyclone threatening Mauritius or Madagascar",
  "storms": [
   {
-   "name": "Five",
+   "name": "Bertrand",
    "closing_in": false,
-   "summary": "Five (tropical storm (jtwc estimate), max wind 65 km/h) is 3,948 km from Mauritius, moving W at 26 km/h. Closest to Madagascar's coast: 3,350 km, Tue 08 Dec ~10:00 (in 110 h). Closest to Mauritius: 2,848 km, Tue 08 Dec ~10:00 (in 110 h)."
+   "summary": "Bertrand (tropical cyclone, max wind 148 km/h) is 3,660 km from Mauritius. Closest to Madagascar's coast: 3,118 km, Wed 09 Dec ~10:00 (in 118 h). Closest to Mauritius: 2,612 km, Wed 09 Dec ~10:00 (in 118 h). For comparison, the US Joint Typhoon Warning Center (JTWC) forecasts: closest to Mauritius 2,755 km, Wed 09 Dec ~04:00 (in 112 h)."
   }
  ],
- "disturbances": [
-  {
-   "id": "90S",
-   "chance": "unknown",
-   "summary": "Watching Invest 90S near 4.2\u00b0S 94.2\u00b0E: 4,349 km from Mauritius, 5,321 km from Antananarivo. JTWC chance of becoming a tropical cyclone within 24 h: unknown."
-  }
- ],
+ "disturbances": [],
  "feed_errors": []
 }

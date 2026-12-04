@@ -1,6 +1,5 @@
 # No cyclone threatening Mauritius or Madagascar
 
-_Checked Thu 03 Dec 2026 20:22 Mauritius time._
+_Checked Fri 04 Dec 2026 11:55 Mauritius time._
 
-- Five (tropical storm (jtwc estimate), max wind 65 km/h) is 3,948 km from Mauritius, moving W at 26 km/h. Closest to Madagascar's coast: 3,350 km, Tue 08 Dec ~10:00 (in 110 h). Closest to Mauritius: 2,848 km, Tue 08 Dec ~10:00 (in 110 h).
-- Watching Invest 90S near 4.2°S 94.2°E: 4,349 km from Mauritius, 5,321 km from Antananarivo. JTWC chance of becoming a tropical cyclone within 24 h: unknown.
+- Bertrand (tropical cyclone, max wind 148 km/h) is 3,660 km from Mauritius. Closest to Madagascar's coast: 3,118 km, Wed 09 Dec ~10:00 (in 118 h). Closest to Mauritius: 2,612 km, Wed 09 Dec ~10:00 (in 118 h). For comparison, the US Joint Typhoon Warning Center (JTWC) forecasts: closest to Mauritius 2,755 km, Wed 09 Dec ~04:00 (in 112 h).
