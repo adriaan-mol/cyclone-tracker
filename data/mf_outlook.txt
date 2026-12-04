@@ -1,24 +1,24 @@
-AWIO20 FMEE 031103
+AWIO20 FMEE 041119
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/03 A 1200 UTC
+DATE: 2026/12/04 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
-NIL.
+
+
+Bulletins WTIO20 and WTIO30 003/04 issued at 06 UTC sur le Cyclone Tropical BERTRAND. Next bulletins issued at 12 UTC
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin shows a nascent Near-Equatorial Trough (NET) configuration in the far east of our area of responsibility, near 5oS, west of system 90S tracked by the Jakarta TCWC. Moderate to strong convective activity is therefore concentrated in this area. Weak to moderate convective activity is also present near Diego Garcia.
+The basin is returning to a Near-Equatorial Talweg (NET) configuration between 70oE and 80oE and between 5oS and 10oS, west of Tropical Cyclone Bertrand, which the RSMC La Reunion has been monitoring since last night. Moderate to strong convective activity is therefore concentrated in this area. Light to moderate convective activity is also present near Diego Garcia, the Seychelles archipelago, and between the northeastern coast of Madagascar and the Comoros archipelago.
 
 In a dry Madden-Julian Oscillation (MJO) context, the wave conditions are currently unfavorable for cyclogenesis. However, the presence of an Equatorial Rossby Wave (ER) on the far eastern part of the basin contributes to improved convergence on the poleward side and has favored cyclogenesis of the system in the Indonesian basin, at the boundary with our basin.
 
-Moderate Tropical Storm originating from the Indonesian area:System 90S, currently tracked by BMKG, is located near the boundary of our basin at 5.9oS/90.7oE as of 09 UTC. Its intensity is estimated at 35 kt by BMKG. It is expected to enter our basin very soon, and monitoring by the RSMC of Reunion will begin at 18 UTC. Environmental conditions are favorable for rapid intensification for this small-sized system.For further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
-
-The risk of entry of a tropical storm in the eastern part of the basin is high in the next 48 hours.
+Tropical Cyclone BERTRAND : Information at 09 UTC : Estimated position: 5.5S / 87.6EMovement : WNW, 6 ktMaximum wind speed (averaged over 10 minutes): 80 ktEstimated central pressure: 969 hPaFor further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
 
 
 
