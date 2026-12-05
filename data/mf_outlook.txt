@@ -1,26 +1,26 @@
-AWIO20 FMEE 041119
+AWIO20 FMEE 051111
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/04 A 1200 UTC
+DATE: 2026/12/05 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
 
 
-Bulletins WTIO20 and WTIO30 003/04 issued at 06 UTC sur le Cyclone Tropical BERTRAND. Next bulletins issued at 12 UTC
+Bulletins WTIO20 and WTIO30 007/04 issued at 06 UTC sur la Forte Tempete Tropicale BERTRAND. Next bulletins issued at 12 UTC
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin is returning to a Near-Equatorial Talweg (NET) configuration between 70oE and 80oE and between 5oS and 10oS, west of Tropical Cyclone Bertrand, which the RSMC La Reunion has been monitoring since last night. Moderate to strong convective activity is therefore concentrated in this area. Light to moderate convective activity is also present near Diego Garcia, the Seychelles archipelago, and between the northeastern coast of Madagascar and the Comoros archipelago.
+The basin exhibits a Near Equatorial Through (NET) pattern east of 70oE around 05oS. Severe Tropical Storm Bertrand is located within this NET. Convective activity is weak to moderate and locally strong near the system.
 
-In a dry Madden-Julian Oscillation (MJO) context, the wave conditions are currently unfavorable for cyclogenesis. However, the presence of an Equatorial Rossby Wave (ER) on the far eastern part of the basin contributes to improved convergence on the poleward side and has favored cyclogenesis of the system in the Indonesian basin, at the boundary with our basin.
+In the context of a dry Madden-Julian Oscillation (MJO), the large-scale environment is not particularly conducive for cyclogenesis currently. The presence of the Equatorial Rossby Wave (ER) over the eastern part of the basin has nevertheless promoted the cyclogenesis of BERTRAND in the Indonesian AoR and continues to contribute to the NET pattern.
 
-Tropical Cyclone BERTRAND : Information at 09 UTC : Estimated position: 5.5S / 87.6EMovement : WNW, 6 ktMaximum wind speed (averaged over 10 minutes): 80 ktEstimated central pressure: 969 hPaFor further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
+Severe Tropical Storm BERTRAND : Information at 09 UTC : Estimated position: 5.5S / 86.0EMovement : WNW, 4 ktMaximum wind speed (averaged over 10 minutes): 60 ktEstimated central pressure: 984 hPaFor further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
 
-
+Apart from the system BERTRAND, development of a moderate tropical storm is not expected for the next 5 days.
 
 10-day outlook:
 Nothing to report
@@ -31,5 +31,4 @@ Very low: less than 10%      Moderate: 30% to 60%      Very high: over 90%
 Low: 10% to 30%              High: 60% to 90%
 
 The Southwestern Indian ocean basin extends from the Equator to 40S and from the african coastlines to 90E.
-
 
