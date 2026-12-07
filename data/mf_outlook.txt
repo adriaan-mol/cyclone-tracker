@@ -1,29 +1,29 @@
-AWIO20 FMEE 061050
+AWIO20 FMEE 071117
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/06 A 1200 UTC
+DATE: 2026/12/07 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
 
 
-Bulletins WTIO20 and WTIO30 011/04 issued at 06 UTC sur le Cyclone Tropical BERTRAND. Next bulletins issued at 12 UTC.
+Bulletins WTIO20 and WTIO30 015/04 issued at 06 UTC sur le Cyclone Tropical Intense BERTRAND. Next bulletins issued at 12 UTC.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin exhibits a Near Equatorial Through (NET) pattern east of 65oE around 06oS. Tropical Cyclone Bertrand is located within this NET. Convective activity is weak to moderate around this NET and locally strong near the system. Pretty strong activity is also present over the central part of the Mozambique Channel along a cold front moving northward which should weaken soon.
+The basin exhibits a Near Equatorial Through (NET) pattern east of 56oE around 06oS. Tropical Cyclone Bertrand is located to the east of this NET. Convective activity is weak to moderate around this NET and locally strong near the system.
 
 In the context of a dry Madden-Julian Oscillation (MJO), the large-scale environment is not particularly conducive for cyclogenesis currently. The presence of the Equatorial Rossby Wave (ER) over the eastern part of the basin has nevertheless promoted the cyclogenesis of BERTRAND and continues to contribute to the NET pattern.
 
-Tropical Cyclone BERTRAND : Information at 09 UTC : Estimated position : 4.9S / 84.0EMovement : WNW, 5 ktMaximum wind speed (averaged over 10 minutes) : 80 ktEstimated central pressure : 970 hPaFor further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
+Intense Tropical Cyclone BERTRAND : Information at 09 UTC : Estimated position : 4.97S / 83.4EMovement : SSW, 3 ktMaximum wind speed (averaged over 10 minutes) : 100 ktEstimated central pressure : 948 hPaFor further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
 
 Apart from the system BERTRAND, development of a moderate tropical storm is not expected for the next 5 days.
 
 10-day outlook:
-Nothing to report
+The approach of a wet MJO in the basin could enhance favorable conditions for cyclogenesis. Additionally, it coincides with a crossing of shorter Equatorial-Rossby and Kelvin waves.
 
 NOTA BENE: The likelihood is an estimate of the chance of genesis of a moderate tropical storm over the basin within the next five days:
 
@@ -31,4 +31,5 @@ Very low: less than 10%      Moderate: 30% to 60%      Very high: over 90%
 Low: 10% to 30%              High: 60% to 90%
 
 The Southwestern Indian ocean basin extends from the Equator to 40S and from the african coastlines to 90E.
+
 
