@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T11:20Z",
- "generated_mut": "Wed 09 Dec 2026 15:20",
+ "generated": "2026-12-09T12:20Z",
+ "generated_mut": "Wed 09 Dec 2026 16:20",
  "closing_in": false,
  "mauritius_warning": null,
  "rodrigues_warning": null,
@@ -14,9 +14,11 @@
   {
    "name": "Bertrand",
    "closing_in": false,
-   "summary": "Bertrand (intense tropical cyclone, max wind 204 km/h) is 2,795 km from Mauritius. Closest to Madagascar's coast: 1,927 km, Mon 14 Dec ~10:00 (in 115 h). Closest to Mauritius: 1,176 km, Mon 14 Dec ~10:00 (in 115 h). For comparison, the US Joint Typhoon Warning Center (JTWC) forecasts: closest to Mauritius 1,137 km, Mon 14 Dec ~10:00 (in 115 h)."
+   "summary": "Bertrand (intense tropical cyclone, max wind 204 km/h) is 2,795 km from Mauritius. Closest to Madagascar's coast: 1,927 km, Mon 14 Dec ~10:00 (in 114 h). Closest to Mauritius: 1,176 km, Mon 14 Dec ~10:00 (in 114 h). For comparison, the US Joint Typhoon Warning Center (JTWC) forecasts: closest to Mauritius 1,137 km, Mon 14 Dec ~10:00 (in 114 h)."
   }
  ],
  "disturbances": [],
- "feed_errors": []
+ "feed_errors": [
+  "Mauritius Meteorological Services: HTTP Error 503: Service Unavailable"
+ ]
 }
