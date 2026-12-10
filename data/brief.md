@@ -1,5 +1,5 @@
 # No cyclone threatening Mauritius or Madagascar
 
-_Checked Thu 10 Dec 2026 00:24 Mauritius time._
+_Checked Thu 10 Dec 2026 07:00 Mauritius time._
 
-- Bertrand (intense tropical cyclone, max wind 167 km/h) is 2,746 km from Mauritius. Closest to Madagascar's coast: 1,875 km, Mon 14 Dec ~22:00 (in 118 h). Closest to Mauritius: 1,092 km, Mon 14 Dec ~22:00 (in 118 h). For comparison, the US Joint Typhoon Warning Center (JTWC) forecasts: closest to Mauritius 1,087 km, Mon 14 Dec ~22:00 (in 118 h).
+- Bertrand (tropical cyclone, max wind 148 km/h) is 2,685 km from Mauritius. Closest to Madagascar's coast: 1,908 km, Mon 14 Dec ~04:00 (in 93 h). Closest to Mauritius: 1,120 km, Tue 15 Dec ~04:00 (in 117 h). For comparison, the US Joint Typhoon Warning Center (JTWC) forecasts: closest to Mauritius 1,120 km, Tue 15 Dec ~04:00 (in 117 h).
