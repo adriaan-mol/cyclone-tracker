@@ -1,24 +1,24 @@
-AWIO20 FMEE 091042
+AWIO20 FMEE 101151
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/09 A 1200 UTC
+DATE: 2026/12/10 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
 
 
-Bulletins WTIO20 and WTIO30 023/04 issued at 06 UTC sur le Cyclone Tropical Intense BERTRAND. Next bulletins issued at 12 UTC.
+Bulletins WTIO20 and WTIO30 027/04 issued at 06 UTC sur le Cyclone Tropical BERTRAND. Next bulletins issued at 12 UTC.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin exhibits a Near Equatorial Through (NET) all along the basin around 06oS. Convective activity is weak to moderate around this NET and locally strong near Intense Tropical Cyclone BERTRAND.
+The basin exhibits a monsoon through (MT) pattern along 07oS and between 50oE and 70oE. Convective activity is weak to moderate on both sides of the MT, but remains strong near Tropical Cyclone BERTRAND.
 
 Despite the gradual onset of a moist phase of the MJO and the westward shift of the Equatorial Rossby Wave, the slow westward motion of BERTRAND should limit any potential for secondary cyclogenesis over the coming days.
 
-Intense Tropical Cyclone BERTRAND : Information at 09 UTC : Estimated position : 7.3S / 79.65EMovement : SW, 3 ktMaximum wind speed (averaged over 10 minutes) : 105 ktEstimated central pressure : 941 hPaFor further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
+Intense Tropical Cyclone BERTRAND : Information at 09 UTC : Estimated position : 8.3S / 78.3EMovement : SW, 6 ktMaximum wind speed (averaged over 10 minutes) : 75 ktEstimated central pressure : 968 hPaFor further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
 
 Apart from the system BERTRAND, development of a moderate tropical storm is not expected for the next 5 days.
 
@@ -31,4 +31,5 @@ Very low: less than 10%      Moderate: 30% to 60%      Very high: over 90%
 Low: 10% to 30%              High: 60% to 90%
 
 The Southwestern Indian ocean basin extends from the Equator to 40S and from the african coastlines to 90E.
+
 
