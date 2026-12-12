@@ -1,29 +1,29 @@
-AWIO20 FMEE 111133
+AWIO20 FMEE 121046
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/11 A 1200 UTC
+DATE: 2026/12/12 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
 
 
-Bulletins WTIO20 and WTIO30 031/04 issued at 06 UTC sur le Cyclone Tropical Intense BERTRAND. Next bulletins issued at 12 UTC.
+Bulletins WTIO20 and WTIO30 035/04 issued at 06 UTC sur le Cyclone Tropical Intense BERTRAND. Next bulletins issued at 12 UTC.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin displays a Monsoon Trough (MT) pattern from 50oE to 70oE and along 6 to 9oS. Convective activity is moderate on the northeastern edge of the MT and locally strong near cyclone BERTRAND which is located to the southeast of the MT.
+The basin exhibits a Monsoon trough (MT) pattern extending between the Inner Islands of the Seychelles and the intense tropical cyclone BERTRAND, in the east-central part of the basin. Convective activity is strong nearby in the core of the system and its immediate periphery. Weak to locally moderate activity is observed along the northern edge of the MT's northern boundary. Additionally, moderate activity is noted near the equator, southeast of the remnant low KAANI, and in the trade wind deceleration zone in the northeast of the basin.
 
 Despite the current moist phase of the MJO, the westward shift of the Equatorial Rossby wave, then the passage of a Kelvin wave, the presence of system BERTRAND should limit potential for cyclogenesis over the coming days because of reduced convergence on the southern side of the MT.
 
-Intense Tropical Cyclone BERTRAND : Information at 09 UTC : Estimated position : 9.7S / 75.6EMovement : SW, 10 ktMaximum wind speed (averaged over 10 minutes) : 110 ktEstimated central pressure : 935 hPaFor further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
+Intense Tropical Cyclone BERTRAND : Information at 09 UTC : Estimated position : 12.3S / 71.7EMovement : SW, 13 ktMaximum wind speed (averaged over 10 minutes) : 105 ktEstimated central pressure : 945 hPaFor further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
 
 Apart from system BERTRAND, development of a tropical storm is not expected during the next 5 days.
 
 10-day outlook:
-A monsoon flow surge along the African coast is expected to slightly enhance convergence in the Mozambique Channel, where the EPS suggests a slight risk of cyclogenesis near December 17-18th. However, convergence seems insufficient and the risk is very limited. Over the rest of the basin, chances of cyclogenesis should remain very low at least until the summer solstice because of a near-equatorial easterly wind anomaly due to the anticyclonic phase of the Rossby wave.
+A monsoon flow surge along the African coast is expected to slightly enhance convergence in the Mozambique Channel, where the EPS still suggests a very limited risk of cyclogenesis near December 17th with convergence appearing insufficient. Over the rest of the basin, chances of cyclogenesis should remain virtually non-existent at least until the summer solstice because of a near-equatorial easterly wind anomaly due to the anticyclonic phase of the Rossby wave. At the very end of the period, an interaction between waves (Kelvin wave, cyclonic phase of the Rossby wave) is glimpsed at the eastern boundary of our area of responsibility, which currently does not materialize into a cyclogenesis risk in the medium-range ensemble models.
 
 NOTA BENE: The likelihood is an estimate of the chance of genesis of a moderate tropical storm over the basin within the next five days:
 
@@ -31,5 +31,4 @@ Very low: less than 10%      Moderate: 30% to 60%      Very high: over 90%
 Low: 10% to 30%              High: 60% to 90%
 
 The Southwestern Indian ocean basin extends from the Equator to 40S and from the african coastlines to 90E.
-
 
