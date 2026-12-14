@@ -1,24 +1,24 @@
-AWIO20 FMEE 131125
+AWIO20 FMEE 141054
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/13 A 1200 UTC
+DATE: 2026/12/14 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
 
 
-Bulletins WTIO20 and WTIO30 039/04 issued at 06 UTC sur le Cyclone Tropical Intense BERTRAND. Next bulletins issued at 12 UTC.
+Bulletins WTIO20 and WTIO30 043/04 issued at 06 UTC sur le Cyclone Tropical Intense BERTRAND. Next bulletins issued at 12 UTC.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin exhibits a very limited Monsoon Trough (TM) pattern due to the approach of the intense tropical cyclone BERTRAND. This TM extends from 49oE to 55oE along 6oS near the Seychelles. Meanwhile, BERTRAND is positioned 730 km northeast of Rodrigues. Convection is strong within BERTRAND and its immediate periphery. It is also moderate to strong north of the TM, north of the Mozambique Channel, and in the eastern part of the basin.
+The basin exhibits a very limited Monsoon Trough (TM) pattern due to the approach of the intense tropical cyclone BERTRAND. This TM extends from 49oE to 55oE along 6oS near the Seychelles. Meanwhile, BERTRAND is positioned 550 km northeast of Rodrigues. Convection is strong within BERTRAND and its immediate periphery. It is also moderate to strong north of the TM, north of the Mozambique Channel, and in the eastern part of the basin.
 
 The Equatorial-Rossby (ER) wave, associated with the intense tropical cyclone Bertrand, generates a strong westerly anomaly. It reinforces the one already present behind the wet Madden-Julian Oscillation (MJO) crossing the basin. Additionally, a Kelvin wave, currently positioned north of the Mozambique Channel, adds its share of convection and westerly acceleration. However, Bertrand almost completely cuts off the trade wind supply and destroys the convergence in the monsoon trough (TM), thereby eliminating the risk of cyclogenesis.
 
-Intense Tropical Cyclone BERTRAND : Information at 09 UTC : Estimated position : 14.2S / 68.6EMovement : SW, 6 ktMaximum wind speed (averaged over 10 minutes) : 95 ktEstimated central pressure : 954 hPaFor further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
+Intense Tropical Cyclone BERTRAND : Information at 09 UTC : Estimated position : 16.6S / 67.5EMovement : S, 10 ktMaximum wind speed (averaged over 10 minutes) : 95 ktEstimated central pressure : 950 hPaFor further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
 
 Apart from system BERTRAND, development of a tropical storm is not expected during the next 5 days.
 
@@ -31,4 +31,5 @@ Very low: less than 10%      Moderate: 30% to 60%      Very high: over 90%
 Low: 10% to 30%              High: 60% to 90%
 
 The Southwestern Indian ocean basin extends from the Equator to 40S and from the african coastlines to 90E.
+
 
