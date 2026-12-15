@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-14T19:06Z",
- "generated_mut": "Mon 14 Dec 2026 23:06",
+ "generated": "2026-12-15T05:40Z",
+ "generated_mut": "Tue 15 Dec 2026 09:40",
  "closing_in": true,
  "mauritius_warning": null,
  "rodrigues_warning": {
   "island": "Rodrigues",
   "class": "I",
   "class_num": 1,
-  "issued": "2026-12-14T18:10Z",
-  "summary": "At 2200 hours, the Intense Tropical Cyclone BERTRAND was centered at about 475 km to the East-northeast of Rodrigues in latitude 18.1 degrees south and longitude 67.5 degrees east. It is moving in a general southerly direction at about 15 km/h. BERTRAND still represents a potential threat to Rodrigues due to its position and its displacement. A slight inflection of its trajectory towards the west may bring its centre closer to Rodrigues and cause cyclonic conditions during the day tomorrow.",
+  "issued": "2026-12-15T00:10Z",
+  "summary": "During the night, BERTRAND weakened into a tropical cyclone and at 0400 hours this morning it was centered at about 435 km to the East-northeast of Rodrigues in latitude 19.0 degrees south and longitude 67.5 degrees east. The tropical cyclone BERTRAND is moving in a southerly direction at an accelerated speed of 20 km/h.",
   "next_bulletin": null,
   "url": "http://metservice.intnet.mu/cyclone-bulletin-english-rodrigues.php"
  },
  "warning_lines": [
-  "Cyclone warning Class I in force in Rodrigues, bulletin of Mon 14 Dec 22:10."
+  "Cyclone warning Class I in force in Rodrigues, bulletin of Tue 15 Dec 04:10."
  ],
  "storm_count": 1,
  "image_url": "https://adriaan-mol.github.io/cyclone-tracker/latest.png",
@@ -24,7 +24,7 @@
   {
    "name": "Bertrand",
    "closing_in": false,
-   "summary": "Bertrand (tropical cyclone, max wind 157 km/h) is 1,070 km from Mauritius. Closest to Madagascar's coast: 1,822 km, Mon 14 Dec ~22:00 (1 h ago). Closest to Mauritius: 1,044 km, Tue 15 Dec ~09:30 (in 10 h). For comparison, the US Joint Typhoon Warning Center (JTWC) forecasts: closest to Mauritius 1,092 km, Tue 15 Dec ~02:30 (in 4 h)."
+   "summary": "Bertrand (tropical cyclone, max wind 148 km/h) is 1,057 km from Mauritius. Closest to Madagascar's coast: 1,847 km, Tue 15 Dec ~04:00 (6 h ago). Mauritius: closest point already passed, moving away."
   }
  ],
  "disturbances": [],
