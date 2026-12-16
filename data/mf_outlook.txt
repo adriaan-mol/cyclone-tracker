@@ -1,29 +1,29 @@
-AWIO20 FMEE 151122
+AWIO20 FMEE 161146
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/15 A 1200 UTC
+DATE: 2026/12/16 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
 
 
-Bulletins WTIO20 and WTIO30 047/04 issued at 06 UTC sur le Cyclone Tropical BERTRAND. Next bulletins issued at 12 UTC.
+Bulletins WTIO20 and WTIO30 051/04 issued at 06 UTC sur la Depression Post-Tropicale BERTRAND.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin features a near equatorial through (NET) pattern on the far eastern side, east of 80oE and near 3oS. Further west, there is rather a westerly wind confluence zone north of 5oS and between 50 and 70oE.  Finally, a poorly defined monsoon trough (MT) can also be observed in the northern part of the Mozambique Channel near 15oS. Convection is moderate within these three areas, but remains locally strong near Bertrand, particularly in the eastern semicircle of the circulation.
+The basin exhibits a Near-Equatorial Trough (NET) pattern on its eastern edge, east of 90oE. Further west, the basin configuration is disrupted by the presence of the Post-Tropical Depression BERTRAND to the south, which limits convergence on the polar side. Convective activity is moderate to strong within the NET, and weak to moderate elsewhere, particularly over the northern part of the Mozambique Channel and near the equatorial westerly flow.
 
-The Equatorial Rossby (ER) wave, associated with Tropical Cyclone BERTRAND, is generating a strong westerly wind anomaly over the central and western parts of the basin. Over the eastern part of the basin, this westerly wind anomaly is rather linked to the passage of the wet MJO. Meanwhile, the passage of a Kelvin wave north of the Mozambique Channel is responsible for the temporary surge in the monsoon flow along the African coast and for the poorly defined monsoon trough (MT) structure observed over the northern Mozambique Channel. This MT is expected to dissipate over the next few days in connection with the eastward propagation of the Kelvin wave. Over the rest of the basin, the presence of BERTRAND should strongly limit trade wind convergence on the southern side and the risk of cyclogenesis over the coming days.
+The Equatorial-Rossby Wave (ER), associated with BERTRAND, combined with a Kelvin wave, is generating strong westerly anomalies over the central and western parts of the basin. However, with the respective shifts in these two waves, these westerly winds are expected to dissipate in the coming days. In the eastern part of the basin (particularly in the Indonesian region), this westerly wind anomaly is mainly related to the passage of the moist MJO and, in the longer term, the Kelvin wave.
 
-Tropical Cyclone BERTRAND : Information at 09 UTC : Estimated position : 20.4S / 67.6EMovement : SSE, 10 ktMaximum wind speed (averaged over 10 minutes) : 75 ktEstimated central pressure : 983 hPaFor further information, please refer to bulletins WTIO20 and WTIO30 issued at 06 UTC and following.
+Post-Tropical Depression BERTRAND : Information at 09 UTC : Estimated position : 21.4S / 68.0EMovement : E, 01 ktMaximum wind speed (averaged over 10 minutes) : 50ktEstimated central pressure : 988hPaFor further information, please refer to the last bulletins WTIO20 and WTIO30 issued at 06 UTC.
 
 Apart from system BERTRAND, development of a tropical storm is not expected during the next 5 days.
 
 10-day outlook:
-The risk of cyclogenesis should remain virtually non-existent at least until the summer solstice because of a near-equatorial easterly wind anomaly due to the anticyclonic phase of the Rossby wave. At the very end of the period, an interaction between waves (Kelvin wave, cyclonic phase of the Rossby wave) is glimpsed at the eastern boundary of our area of responsibility, which currently does not materialize into a cyclogenesis risk in the medium-range ensemble models.
+The risk of cyclogenesis should remain virtually non-existent at least until the summer solstice because of a near-equatorial easterly wind anomaly. At the very end of the period, an interaction between waves (Kelvin wave, cyclonic phase of the Rossby wave) is glimpsed at the eastern boundary of our area of responsibility, which currently does not materialize into a significant cyclogenesis risk in the medium-range ensemble models.
 
 NOTA BENE: The likelihood is an estimate of the chance of genesis of a moderate tropical storm over the basin within the next five days:
 
@@ -31,4 +31,5 @@ Very low: less than 10%      Moderate: 30% to 60%      Very high: over 90%
 Low: 10% to 30%              High: 60% to 90%
 
 The Southwestern Indian ocean basin extends from the Equator to 40S and from the african coastlines to 90E.
+
 
