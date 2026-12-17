@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T02:11Z",
- "generated_mut": "Thu 17 Dec 2026 06:11",
+ "generated": "2026-12-17T04:12Z",
+ "generated_mut": "Thu 17 Dec 2026 08:12",
  "closing_in": false,
  "mauritius_warning": null,
  "rodrigues_warning": null,
@@ -14,11 +14,12 @@
   {
    "name": "Bertrand",
    "closing_in": false,
-   "summary": "Bertrand (tropical storm (jtwc estimate), max wind 83 km/h) is 1,100 km from Mauritius, moving NE at 3 km/h. Closest to Madagascar's coast: 1,961 km, Wed 16 Dec ~16:00 (14 h ago). Mauritius: closest point already passed, moving away."
+   "summary": "Bertrand (tropical storm (jtwc estimate), max wind 83 km/h) is 1,100 km from Mauritius, moving NE at 3 km/h. Closest to Madagascar's coast: 1,961 km, Wed 16 Dec ~16:00 (16 h ago). Mauritius: closest point already passed, moving away."
   }
  ],
  "disturbances": [],
  "feed_errors": [
+  "GDACS feed: The read operation timed out",
   "Mauritius Meteorological Services: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
  ]
 }
