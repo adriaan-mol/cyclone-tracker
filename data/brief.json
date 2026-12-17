@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T05:13Z",
- "generated_mut": "Thu 17 Dec 2026 09:13",
+ "generated": "2026-12-17T08:14Z",
+ "generated_mut": "Thu 17 Dec 2026 12:14",
  "closing_in": false,
  "mauritius_warning": null,
  "rodrigues_warning": null,
@@ -14,7 +14,6 @@
  "disturbances": [],
  "feed_errors": [
   "JTWC: HTTP Error 403: Forbidden",
-  "Mauritius Meteorological Services: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
   "JTWC outlook: HTTP Error 403: Forbidden"
  ]
 }
