@@ -1,29 +1,29 @@
-AWIO20 FMEE 161146
+AWIO20 FMEE 171119
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/16 A 1200 UTC
+DATE: 2026/12/17 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
-
-
-Bulletins WTIO20 and WTIO30 051/04 issued at 06 UTC sur la Depression Post-Tropicale BERTRAND.
+NIL.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin exhibits a Near-Equatorial Trough (NET) pattern on its eastern edge, east of 90oE. Further west, the basin configuration is disrupted by the presence of the Post-Tropical Depression BERTRAND to the south, which limits convergence on the polar side. Convective activity is moderate to strong within the NET, and weak to moderate elsewhere, particularly over the northern part of the Mozambique Channel and near the equatorial westerly flow.
+The basin exhibits a poorly defined Near-Equatorial Trough (NET) pattern, disrupted by the presence of a remnant low (formerly named BERTRAND) to the south of the basin and a cyclonic gyre to the northeast of the basin. Convective activity is moderate around this gyre. Weak to moderate activity is also observed along the Tanzanian coast, linked to the monsoon flow convergence along the shoreline.
 
-The Equatorial-Rossby Wave (ER), associated with BERTRAND, combined with a Kelvin wave, is generating strong westerly anomalies over the central and western parts of the basin. However, with the respective shifts in these two waves, these westerly winds are expected to dissipate in the coming days. In the eastern part of the basin (particularly in the Indonesian region), this westerly wind anomaly is mainly related to the passage of the moist MJO and, in the longer term, the Kelvin wave.
+The Equatorial Rossby Wave (ER), which had generated and accompanied the former system BERTRAND, and a Kelvin Wave are producing strong westerly anomalies over the central and western parts of the basin. However, the former system BERTRAND disrupts the poleward convergence, thus eliminating any cyclogenesis potential in these areas. By the end of the week, the relative shift of these two waves puts an end to these westerly surges.Over the eastern part of the basin (and in the Indonesian Area of Responsability), this westerly wind anomaly is rather linked to the passage of the wet MJO phase and that of a Kelvin Wave around the end of the week. The contribution of a MRG can also be mentioned early next week. Nevertheless, the low-frequency context seems to prevail and inhibit cyclogenesis tendencies..
 
-Post-Tropical Depression BERTRAND : Information at 09 UTC : Estimated position : 21.4S / 68.0EMovement : E, 01 ktMaximum wind speed (averaged over 10 minutes) : 50ktEstimated central pressure : 988hPaFor further information, please refer to the last bulletins WTIO20 and WTIO30 issued at 06 UTC.
+Remnant low BERTRAND :Information at 09 UTC : Estimated position: 21.0S / 68.4EMovement : NW, 2 ktMaximum wind speed (averaged over 10 minutes): 25 ktEstimated central pressure: 1003 hPaBy now, the low-pressure system no longer shows any convection and has become distinctly asymmetrical. An ASCAT-C swath at 0429 UTC partly reveals an ovoid circulation with asymmetrical wind speeds, with up to 28 kt still observed in the southwest quadrant.
 
-Apart from system BERTRAND, development of a tropical storm is not expected during the next 5 days.
+For the next 5 days, there is no potential for reintensification of this remnant low.
+
+
 
 10-day outlook:
-The risk of cyclogenesis should remain virtually non-existent at least until the summer solstice because of a near-equatorial easterly wind anomaly. At the very end of the period, an interaction between waves (Kelvin wave, cyclonic phase of the Rossby wave) is glimpsed at the eastern boundary of our area of responsibility, which currently does not materialize into a significant cyclogenesis risk in the medium-range ensemble models.
+At the very end of the period, the arrival of a Rossby wave at the eastern boundary of our area of responsibility is glimpsed, but it is not currently materializing as a significant cyclogenesis risk in the medium-range ensemble models.
 
 NOTA BENE: The likelihood is an estimate of the chance of genesis of a moderate tropical storm over the basin within the next five days:
 
