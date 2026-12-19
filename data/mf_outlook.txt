@@ -1,10 +1,10 @@
-AWIO20 FMEE 181045
+AWIO20 FMEE 191132
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/18 A 1200 UTC
+DATE: 2026/12/19 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
@@ -12,18 +12,14 @@ NIL.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin exhibits a poorly defined Monsoon Trough (MT) structure, stretching between 47oE and 53oE north of Madagascar. Convective activity is weak on either side of this trough, as well as in the northern Mozambique Channel. It is moderate between Gan and Diego Garcia.
+The basin shows an ill-defined pattern, with a weak monsoon flow west of the Seychelles and a developing Near-Equatorial Trough (NET) east of 80oE. Convective activity is very weak over the eastern part of the basin and is concentrated near the NET.
 
-The Equatorial Rossby Wave (ER), which had generated and accompanied the former system BERTRAND is still producing westerly anomalies over the central and western parts of the basin. However, the former system BERTRAND disrupts the poleward convergence, thus eliminating any cyclogenesis potential in these areas. By the end of the week, the shift of this wave puts an end to these westerly surges, which are even replaced by an easterly anomaly stemming from an anticyclonic ER located in the following area.
+Over the next few days, easterly wind anomalies  which are unfavourable to cyclogenesis  will prevail across a large part of the central and western half of the basin, mainly due to the powerful Equatorial Rossby wave, which continues to shift westward.
 
-Remnant low BERTRAND :Information at 09 UTC : Estimated position: 19.0S / 68.0EMovement : NW, 6 ktMaximum wind speed (averaged over 10 minutes): 25 ktEstimated central pressure: 1009 hPa
-
-For the next 5 days, there is no potential for reintensification of this remnant low.
-
-
+Development of a moderate tropical storm is not expected for the next 5 days.
 
 10-day outlook:
-At the very end of the period, the arrival of a Rossby wave at the eastern boundary of our area of responsibility is glimpsed, but it is not currently materializing as a significant cyclogenesis risk in the medium-range ensemble models. Moreover, the low frequency easterly wind anomaly is streghtened by a dry MJO phase (increase in easterly wind behind the subsidence) making the context more unfavorable for  cyclogenesis.
+Late in the month, a new powerful Equatorial Rossby wave is expected to arrive on the eastern edge of our area of responsibility, but conditions may  remain generally unfavourable for cyclogenesis as the MJO enters a dry phase.
 
 NOTA BENE: The likelihood is an estimate of the chance of genesis of a moderate tropical storm over the basin within the next five days:
 
