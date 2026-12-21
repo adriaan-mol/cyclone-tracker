@@ -1,10 +1,10 @@
-AWIO20 FMEE 191132
+AWIO20 FMEE 201022
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/19 A 1200 UTC
+DATE: 2026/12/20 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
@@ -12,14 +12,18 @@ NIL.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin shows an ill-defined pattern, with a weak monsoon flow west of the Seychelles and a developing Near-Equatorial Trough (NET) east of 80oE. Convective activity is very weak over the eastern part of the basin and is concentrated near the NET.
+The basin shows an ill-defined pattern, with a developing Near-Equatorial Trough (NET) east of 80oE. Convective activity is weak over the eastern part of the basin and is concentrated near the NET.
 
-Over the next few days, easterly wind anomalies  which are unfavourable to cyclogenesis  will prevail across a large part of the central and western half of the basin, mainly due to the powerful Equatorial Rossby wave, which continues to shift westward.
+Over the next few days, easterly wind anomalies  which are unfavourable to cyclogenesis  will prevail across a large part of the central and western half of the basin, mainly due to a dry phase of the MJO.
 
-Development of a moderate tropical storm is not expected for the next 5 days.
+Currently non-existent, the baroclinic dynamics should gradually initiate the deepening of a system by Wednesday south of Madagascar. This system could progressively evolve into a subtropical system, while remaining of weak intensity.
+
+For the next 5 days, in this context of a depressionary system not evolving into a tropical system and remaining of weak intensity, there is no risk of a moderate tropical storm forming.
+
+
 
 10-day outlook:
-Late in the month, a new powerful Equatorial Rossby wave is expected to arrive on the eastern edge of our area of responsibility, but conditions may  remain generally unfavourable for cyclogenesis as the MJO enters a dry phase.
+Due to the establishment of a dry phase of the MJO, the overall context remains unfavorable for cyclogenesis.
 
 NOTA BENE: The likelihood is an estimate of the chance of genesis of a moderate tropical storm over the basin within the next five days:
 
@@ -27,5 +31,4 @@ Very low: less than 10%      Moderate: 30% to 60%      Very high: over 90%
 Low: 10% to 30%              High: 60% to 90%
 
 The Southwestern Indian ocean basin extends from the Equator to 40S and from the african coastlines to 90E.
-
 
