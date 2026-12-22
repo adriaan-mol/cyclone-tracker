@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T07:16Z",
- "generated_mut": "Tue 22 Dec 2026 11:16",
+ "generated": "2026-12-22T09:33Z",
+ "generated_mut": "Tue 22 Dec 2026 13:33",
  "closing_in": false,
  "mauritius_warning": null,
  "rodrigues_warning": null,
@@ -12,7 +12,5 @@
  "headline": "No active cyclones in the South-West Indian Ocean",
  "storms": [],
  "disturbances": [],
- "feed_errors": [
-  "JTWC: not a JTWC track file"
- ]
+ "feed_errors": []
 }
