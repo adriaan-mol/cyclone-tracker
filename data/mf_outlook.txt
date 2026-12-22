@@ -1,10 +1,10 @@
-AWIO20 FMEE 201022
+AWIO20 FMEE 211146
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/20 A 1200 UTC
+DATE: 2026/12/21 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
@@ -12,18 +12,14 @@ NIL.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin shows an ill-defined pattern, with a developing Near-Equatorial Trough (NET) east of 80oE. Convective activity is weak over the eastern part of the basin and is concentrated near the NET.
+The basin has a Near-Equatorial Trough (NET) pattern east of 78oE, in relation to an equatorial westerly wind surge. The rest of the basin keeps an ill-defined pattern. Convective activity is weak to moderate near the NET as well as locally near the Seychelles in the monsoon flow's decelerating area. Southeast of Madagascar, some convergence lines are currently developping, in the warm and moist air associated with a baroclinic zone. A cyclogenesis should start in that area from Tuesday triggered by upper-level baroclinic dynamical forcing. The potential for it becoming a subtropical system, as mentioned in yesterday's bulletin, is expected to be unsignificant because of excessive wind shear and mid-tropospheric dry air.
 
-Over the next few days, easterly wind anomalies  which are unfavourable to cyclogenesis  will prevail across a large part of the central and western half of the basin, mainly due to a dry phase of the MJO.
+Over the next few days, easterly wind anomalies  which are unfavourable to cyclogenesis  will prevail across the centre and western half of the tropical part of the basin, mainly due to the dry phase of the MJO.
 
-Currently non-existent, the baroclinic dynamics should gradually initiate the deepening of a system by Wednesday south of Madagascar. This system could progressively evolve into a subtropical system, while remaining of weak intensity.
-
-For the next 5 days, in this context of a depressionary system not evolving into a tropical system and remaining of weak intensity, there is no risk of a moderate tropical storm forming.
-
-
+Development of a tropical storm is not expected during the next 5 days.
 
 10-day outlook:
-Due to the establishment of a dry phase of the MJO, the overall context remains unfavorable for cyclogenesis.
+Due to the dry phase of the MJO, the overall context remains unfavorable for cyclogenesis. In particular, convergence within the NET over the far eastern part of the basin should remain too low for development. However, a Monsoon Trough (MT) branch should form by the end of December near the south of the Seychelles archipelago and Agalega, possibly favored by some equatorial wave activity. While most NWP output suggests insufficient convergence within the MT, some rare members of ensemble forecasts (physics-based or AI) suggest development of a new tropical low near the north/north-east of Madagascar around New Year's day. The associated cyclogenesis risk seems marginal for the next 10 days but could increase later on.
 
 NOTA BENE: The likelihood is an estimate of the chance of genesis of a moderate tropical storm over the basin within the next five days:
 
@@ -31,4 +27,5 @@ Very low: less than 10%      Moderate: 30% to 60%      Very high: over 90%
 Low: 10% to 30%              High: 60% to 90%
 
 The Southwestern Indian ocean basin extends from the Equator to 40S and from the african coastlines to 90E.
+
 
