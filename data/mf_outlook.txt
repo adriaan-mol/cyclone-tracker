@@ -1,10 +1,10 @@
-AWIO20 FMEE 251211
+AWIO20 FMEE 261148
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/25 A 1200 UTC
+DATE: 2026/12/26 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
@@ -12,7 +12,7 @@ NIL.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin remains in a poorly defined pattern, with a weak trans-equatorial monsoon flow west of 60oE and a weak TPE east of 80oE. Convective activity is generally weak across the basin.
+The basin remains in a poorly defined monsoon through (MT) pattern. Convective activity is generally weak across the basin.
 
 Over the next few days, easterly wind anomalies  which are unfavourable to cyclogenesis  will prevail across the centre and western half of the tropical part of the basin, mainly due to the dry phase of the MJO.
 
