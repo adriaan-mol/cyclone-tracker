@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:21Z",
- "generated_mut": "Mon 28 Dec 2026 00:21",
+ "generated": "2026-12-27T21:22Z",
+ "generated_mut": "Mon 28 Dec 2026 01:22",
  "closing_in": false,
  "mauritius_warning": null,
  "rodrigues_warning": null,
@@ -13,7 +13,6 @@
  "storms": [],
  "disturbances": [],
  "feed_errors": [
-  "JTWC: not a JTWC track file",
-  "Meteo-France La Reunion: The read operation timed out"
+  "JTWC: not a JTWC track file"
  ]
 }
