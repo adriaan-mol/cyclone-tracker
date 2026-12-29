@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T05:29Z",
- "generated_mut": "Tue 29 Dec 2026 09:29",
+ "generated": "2026-12-29T07:30Z",
+ "generated_mut": "Tue 29 Dec 2026 11:30",
  "closing_in": false,
  "mauritius_warning": null,
  "rodrigues_warning": null,
@@ -12,5 +12,7 @@
  "headline": "No active cyclones in the South-West Indian Ocean",
  "storms": [],
  "disturbances": [],
- "feed_errors": []
+ "feed_errors": [
+  "Mauritius Meteorological Services: <urlopen error timed out>"
+ ]
 }
