@@ -1,10 +1,10 @@
-AWIO20 FMEE 270953
+AWIO20 FMEE 281142
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/27 A 1200 UTC
+DATE: 2026/12/28 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
@@ -12,11 +12,15 @@ NIL.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin remains in a poorly defined monsoon through (MT) pattern between 50oE and 82oE. Convective activity is generally weak across the basin but sometimes moderate along the southern side of the MT.
+The basin remains in a monsoon trough (MT) pattern between 45oE and 75oE. Convective activity is generally weak across the basin but occasionally moderate within the MT.
 
-Over the next few days, easterly wind anomalies  which are unfavourable to cyclogenesis  will prevail across the basin, mainly due to the dry phase of the MJO.
+Over the next few days, easterly wind anomalies  which are unfavourable to cyclogenesis  will prevail across the basin, mainly due to the dry phase of the MJO. However, a short equatorial Rossby (ER) wave passing north of the channel is reinforcing vorticity within the monsoon trough (MT) and could generate favorable conditions for cyclogenesis.
 
-Development of a tropical storm is not expected during the next 5 days.
+A suspicious area has emerged within the MT to the northeast of the Seychelles, in a area of low vertical wind shear and over very warm sea surface temperatures (30 to 31oC). In this area, the trade winds accelerate north of Cape Amber and converge with the monsoon flow, creating a favorable configuration for vorticity that coincides with the passage of the ER wave.Most global deterministic models do not simulate cyclogenesis, unlike high-resolution models such as AROME, which forecast a Gale force wind. The same applies to ensemble models, some members of which deepen sufficiently to simulate a moderate tropical storm. However, the low-frequency context and dry MJO phase are limiting this risk of cyclogenesis.
+
+The likelihood of the formation of a moderate tropical storm becomes very weak from Tuesday, December 29th, near the Seychelles.
+
+
 
 10-day outlook:
 Active dry phase of the MJO maintains an overall unfavorable environment for cyclogenesis. From January 4th, a Kelvin wave may temporarily enhance convective activity near the Seychelles, but this is unlikely to be sufficient for cyclogenesis.
