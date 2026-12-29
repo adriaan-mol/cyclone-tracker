@@ -1,10 +1,10 @@
-AWIO20 FMEE 281142
+AWIO20 FMEE 291140
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/28 A 1200 UTC
+DATE: 2026/12/29 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
@@ -12,13 +12,13 @@ NIL.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-The basin remains in a monsoon trough (MT) pattern between 45oE and 75oE. Convective activity is generally weak across the basin but occasionally moderate within the MT.
+The basin returns in a poorly defined monsoon trough (MT) pattern between 45oE and 75oE. Convective activity is generally weak and scattered accross the basin.
 
-Over the next few days, easterly wind anomalies  which are unfavourable to cyclogenesis  will prevail across the basin, mainly due to the dry phase of the MJO. However, a short equatorial Rossby (ER) wave passing north of the channel is reinforcing vorticity within the monsoon trough (MT) and could generate favorable conditions for cyclogenesis.
+Over the next few days, easterly wind anomalies associated with El Nino and the passage of the dry phase of the MJO are likely to prevent the formation of a persistent monsoon trough across the basin. The overall conditions therefore remain unfavorable for cyclogenesis over the next few days, despite the passing of a weak Equatorial Rosby wave east of the Seychelles.
 
-A suspicious area has emerged within the MT to the northeast of the Seychelles, in a area of low vertical wind shear and over very warm sea surface temperatures (30 to 31oC). In this area, the trade winds accelerate north of Cape Amber and converge with the monsoon flow, creating a favorable configuration for vorticity that coincides with the passage of the ER wave.Most global deterministic models do not simulate cyclogenesis, unlike high-resolution models such as AROME, which forecast a Gale force wind. The same applies to ensemble models, some members of which deepen sufficiently to simulate a moderate tropical storm. However, the low-frequency context and dry MJO phase are limiting this risk of cyclogenesis.
+The invest area mentioned yesterday northeast of the Seychelles is no longer apparent on satellite imagery or in scatterometers observations. Furthermore, convection has significantly weakened and scattered across the area. Despite warm surface waters and low vertical wind shear, the lack of convergence within the TM is a major factor limiting cyclogenesis. While some deterministic models continue to maintain a weak circulation near the Seychelles, even high-resolution models such as AROME no longer forecast the formation of a tropical storm. Among the ensemble models, only the U.S. GEFS ensemble still suggests a very low risk of deepening by the end of the week. However, this signal is absent or very isolated among the other ensemble or AI forecasts.
 
-The likelihood of the formation of a moderate tropical storm becomes very weak from Tuesday, December 29th, near the Seychelles.
+Development of a tropical storm is no expected during the next 5 days.
 
 
 
