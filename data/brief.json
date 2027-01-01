@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T12:03Z",
- "generated_mut": "Fri 01 Jan 2027 16:03",
+ "generated": "2027-01-01T20:53Z",
+ "generated_mut": "Sat 02 Jan 2027 00:53",
  "closing_in": false,
  "mauritius_warning": null,
  "rodrigues_warning": null,
@@ -13,6 +13,6 @@
  "storms": [],
  "disturbances": [],
  "feed_errors": [
-  "Mauritius Meteorological Services: <urlopen error timed out>"
+  "Mauritius Meteorological Services: <urlopen error [Errno -5] No address associated with hostname>"
  ]
 }
