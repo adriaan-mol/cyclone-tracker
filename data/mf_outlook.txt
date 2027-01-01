@@ -1,10 +1,10 @@
-AWIO20 FMEE 311101
+AWIO20 FMEE 011146
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2026/12/31 A 1200 UTC
+DATE: 2027/01/01 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
@@ -12,11 +12,11 @@ NIL.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-A Monsoon Trough (MT) pattern is present from 43oE to 75oE, extending from the Tanzanian coast to the Seychelles and to the north-east of Diego Garcia. Moderate convective activity is ongoing in the vicinity of the MT, which includes two weak low pressure areas, one to the east of the Seychelles, the other to the north-east of Diego Garcia. Recent satellite imagery as well as model analyses show the presence of westerly wind shear which limits convective organization associated with these weak low pressure areas.
+A Monsoon Trough (MT) pattern is present from 40oE to 71oE, extending from the Tanzanian coast to the Seychelles and to the north-east of Diego Garcia. Moderate convective activity is ongoing in the vicinity of the MT.
 
-Over the coming days, easterly wind anomalies associated with El Nino and the dry phase of the MJO are expected to continue to limit convergence within the ITCZ, although equatorial Rossby wave activity (ER and MRG) could temporarily try to enhance the monsoon flow. Besides, a baroclinic trough building south of the Mascarenes is expected to reduce the trade wind flow, thus strongly inhibiting convergence south of the MT.
+Over the coming days, easterly wind anomalies associated with El Nino and the dry phase of the MJO are expected to continue to limit convergence within the ITCZ, although equatorial Rossby wave activity (ER and MRG) could temporarily try to enhance the monsoon flow. Besides, a baroclinic trough building south of the Mascarenes is expected to reduce the trade wind flow, thus strongly inhibiting convergence south of the MT. A wet phase of the MJO will return next week over the western part of the basin.
 
-Due to weak low-level wind convergence, the weak low-pressure systems currently present near the Seychelles and near Diego Garcia do not have the potential to develop.Development of a tropical storm is not expected during the next 5 days.
+Development of a tropical storm is not expected during the next 5 days.
 
 10-day outlook:
 In relation to the MJO's dry phase, conditions remain generally unfavourable for cyclogenesis. However, a low-pressure system associated with the mid-latitudes could develop around Madagascar next week, fuelled by the monsoon flow. This situation, combined with the passage of a Kelvin wave, is probably causing some models to forecast some weak chances of cyclogenesis despite the presence of moderate to strong wind shear. Currently, this risk does not appear to be significant.
@@ -27,5 +27,4 @@ Very low: less than 10%      Moderate: 30% to 60%      Very high: over 90%
 Low: 10% to 30%              High: 60% to 90%
 
 The Southwestern Indian ocean basin extends from the Equator to 40S and from the african coastlines to 90E.
-
 
