@@ -1,10 +1,10 @@
-AWIO20 FMEE 011146
+AWIO20 FMEE 021133
 TROPICAL CYCLONE CENTER / RSMC LA REUNION / METEO-FRANCE
 
 BULLETIN FOR CYCLONIC ACTIVITY AND SIGNIFICANT TROPICAL WEATHER
 IN THE SOUTHWEST INDIAN OCEAN
 
-DATE: 2027/01/01 A 1200 UTC
+DATE: 2027/01/02 A 1200 UTC
 
 PART 1: WARNING SUMMARY
 
@@ -12,14 +12,14 @@ NIL.
 
 PART 2 : TROPICAL WEATHER DISCUSSION:
 
-A Monsoon Trough (MT) pattern is present from 40oE to 71oE, extending from the Tanzanian coast to the Seychelles and to the north-east of Diego Garcia. Moderate convective activity is ongoing in the vicinity of the MT.
+The remnants of a Monsoon Trough (MT) pattern, which were still present between 50 and 65oE until this morning, near and east of the Seychelles, are now rapidly vanishing due to the trade winds being deviated southward toward the Mascarenes. Convective activity is mainly present between the Seychelles and the southern Maldives, and has slightly decreased since yesterday, remaining locally moderate within various convergence areas.
 
-Over the coming days, easterly wind anomalies associated with El Nino and the dry phase of the MJO are expected to continue to limit convergence within the ITCZ, although equatorial Rossby wave activity (ER and MRG) could temporarily try to enhance the monsoon flow. Besides, a baroclinic trough building south of the Mascarenes is expected to reduce the trade wind flow, thus strongly inhibiting convergence south of the MT. A wet phase of the MJO will return next week over the western part of the basin.
+Over the coming days, easterly wind anomalies associated with El Nino and ahead of the approaching moist phase of the MJO over Africa, should continue to limit convergence within the ITCZ. Besides, a baroclinic trough building south of the Mascarenes will keep reducing the trade wind flow, thus strongly inhibiting convergence south of the MT.
 
 Development of a tropical storm is not expected during the next 5 days.
 
 10-day outlook:
-In relation to the MJO's dry phase, conditions remain generally unfavourable for cyclogenesis. However, a low-pressure system associated with the mid-latitudes could develop around Madagascar next week, fuelled by the monsoon flow. This situation, combined with the passage of a Kelvin wave, is probably causing some models to forecast some weak chances of cyclogenesis despite the presence of moderate to strong wind shear. Currently, this risk does not appear to be significant.
+A mostly baroclinic-driven low pressure area should remain settled around Madagascar, fuelled by the monsoon flow. This situation, combined with the passage of a Kelvin wave and the incoming moist phase of the MJO over the west of the basin by January 10th, is expected to enhance vorticity over the area, which is also causing some models to forecast some weak chances of cyclogenesis despite the presence of moderate to strong wind shear. A low risk of tropical storm formation could thus gradually emerge, although it does not appear to be significant for the moment.
 
 NOTA BENE: The likelihood is an estimate of the chance of genesis of a moderate tropical storm over the basin within the next five days:
 
@@ -27,4 +27,5 @@ Very low: less than 10%      Moderate: 30% to 60%      Very high: over 90%
 Low: 10% to 30%              High: 60% to 90%
 
 The Southwestern Indian ocean basin extends from the Equator to 40S and from the african coastlines to 90E.
+
 

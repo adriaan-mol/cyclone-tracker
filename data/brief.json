@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T09:15Z",
- "generated_mut": "Sat 02 Jan 2027 13:15",
+ "generated": "2027-01-02T14:25Z",
+ "generated_mut": "Sat 02 Jan 2027 18:25",
  "closing_in": false,
  "mauritius_warning": null,
  "rodrigues_warning": null,
@@ -13,7 +13,6 @@
  "storms": [],
  "disturbances": [],
  "feed_errors": [
-  "JTWC: not a JTWC track file",
   "Mauritius Meteorological Services: <urlopen error timed out>"
  ]
 }
