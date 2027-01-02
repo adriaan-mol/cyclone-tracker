@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T21:54Z",
- "generated_mut": "Sat 02 Jan 2027 01:54",
+ "generated": "2027-01-02T01:00Z",
+ "generated_mut": "Sat 02 Jan 2027 05:00",
  "closing_in": false,
  "mauritius_warning": null,
  "rodrigues_warning": null,
@@ -13,6 +13,7 @@
  "storms": [],
  "disturbances": [],
  "feed_errors": [
+  "GDACS feed: HTTP Error 400: Bad Request",
   "Mauritius Meteorological Services: <urlopen error timed out>"
  ]
 }
